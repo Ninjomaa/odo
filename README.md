@@ -26,6 +26,6 @@ Your footage stays on your device. The map loads its tiles from OpenStreetMap an
 
 ## Install at your own risk
 
-Odo is a free hobby project, given as it is, with no warranty. It isn't code-signed yet, so Windows may say it protected your PC: choose More info, then Run anyway. Deleting from a memory card can't be undone.
+Odo comes as it is, with no warranty. It isn't code-signed yet, so Windows may say it protected your PC: choose More info, then Run anyway. Deleting from a memory card can't be undone.
 
-Odo is part of [ninjomaa](https://ninjomaa.com), a part of [Jomaa Limited](https://jomaa.world).
+Odo is made by [ninjomaa](https://ninjomaa.com), a part of [Jomaa Limited](https://jomaa.world).
